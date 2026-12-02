@@ -18,7 +18,7 @@ RoboChallenge 是原力灵机 Dexmal 与 Hugging Face 联合推出的全球首�
 ## 🏆 榜单
 
 <!-- LEADERBOARD_START -->
-> 更新时间: **2026-12-02 05:15:31 UTC+8**
+> 更新时间: **2026-12-03 01:28:58 UTC+8**
 
 ### RoboChallenge Table30 V2
 
