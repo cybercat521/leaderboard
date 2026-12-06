@@ -18,7 +18,7 @@ RoboChallenge, jointly launched by Dexmal and Hugging Face, is the world's first
 ## 🏆 Leaderboard
 
 <!-- LEADERBOARD_START -->
-> Last updated: **2026-12-06 20:01:16 UTC+8**
+> Last updated: **2026-12-07 04:36:47 UTC+8**
 
 ### RoboChallenge Table30 V2
 
