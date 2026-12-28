@@ -4,635 +4,619 @@
 <rect width="100%" height="100%" rx="12" fill="#fcfcfb"/>
 <text x="24.00" y="48.00" font-size="12" text-anchor="start" font-weight="400" class="muted">机型</text>
 <text x="94.00" y="48.00" font-size="12" text-anchor="start" font-weight="400" class="muted">任务</text>
-<g><title>LoopWAM · LoopWAM</title>
-<text x="364.00" y="26.00" font-size="11" text-anchor="middle" font-weight="400" class="muted">1st</text>
-<text x="364.00" y="48.00" font-size="12" text-anchor="middle" font-weight="600" class="">LoopWAM</text>
-</g>
-<g><title>VLA-DM0.5 · KDDI Research</title>
-<text x="472.00" y="26.00" font-size="11" text-anchor="middle" font-weight="400" class="muted">2nd</text>
-<text x="472.00" y="48.00" font-size="12" text-anchor="middle" font-weight="600" class="">VLA-DM0.5</text>
-</g>
-<g><title>ambase · AVerse001</title>
-<text x="580.00" y="26.00" font-size="11" text-anchor="middle" font-weight="400" class="muted">3rd</text>
-<text x="580.00" y="48.00" font-size="12" text-anchor="middle" font-weight="600" class="">ambase</text>
-</g>
 <g><title>my16 · Tymtbo</title>
-<text x="688.00" y="26.00" font-size="11" text-anchor="middle" font-weight="400" class="muted">#4</text>
-<text x="688.00" y="48.00" font-size="12" text-anchor="middle" font-weight="600" class="">my16</text>
+<text x="364.00" y="26.00" font-size="11" text-anchor="middle" font-weight="400" class="muted">1st</text>
+<text x="364.00" y="48.00" font-size="12" text-anchor="middle" font-weight="600" class="">my16</text>
 </g>
 <g><title>JV0 · JIIOV</title>
+<text x="472.00" y="26.00" font-size="11" text-anchor="middle" font-weight="400" class="muted">2nd</text>
+<text x="472.00" y="48.00" font-size="12" text-anchor="middle" font-weight="600" class="">JV0</text>
+</g>
+<g><title>mc · mcBrains</title>
+<text x="580.00" y="26.00" font-size="11" text-anchor="middle" font-weight="400" class="muted">3rd</text>
+<text x="580.00" y="48.00" font-size="12" text-anchor="middle" font-weight="600" class="">mc</text>
+</g>
+<g><title>MagicBot · MagicBot</title>
+<text x="688.00" y="26.00" font-size="11" text-anchor="middle" font-weight="400" class="muted">#4</text>
+<text x="688.00" y="48.00" font-size="12" text-anchor="middle" font-weight="600" class="">MagicBot</text>
+</g>
+<g><title>Baseline Model · RoboChallenge</title>
 <text x="796.00" y="26.00" font-size="11" text-anchor="middle" font-weight="400" class="muted">#5</text>
-<text x="796.00" y="48.00" font-size="12" text-anchor="middle" font-weight="600" class="">JV0</text>
+<text x="796.00" y="48.00" font-size="12" text-anchor="middle" font-weight="600" class="">Baseline Model</text>
 </g>
 <path d="M 24 62.0 H 850" stroke="#e1e0d9"/>
 <text x="24.00" y="208.00" font-size="12" text-anchor="start" font-weight="600" class="">W1</text>
 <text x="94.00" y="87.00" font-size="12" text-anchor="start" font-weight="400" class="">叠衣服</text>
-<g><title>fold_the_clothes · LoopWAM: not evaluated</title>
-<rect x="311" y="70" width="106" height="25" rx="3" fill="#fcfcfb"/>
+<g><title>fold_the_clothes · my16: 0.00%</title>
+<rect x="311" y="70" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="364.0" y="87" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
-<g><title>fold_the_clothes · VLA-DM0.5: 0.00%</title>
+<g><title>fold_the_clothes · JV0: 0.00%</title>
 <rect x="419" y="70" width="106" height="25" rx="3" fill="#cde2fb"/>
 <text x="472.0" y="87" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
-<g><title>fold_the_clothes · ambase: 0.00%</title>
+<g><title>fold_the_clothes · mc: 0.00%</title>
 <rect x="527" y="70" width="106" height="25" rx="3" fill="#cde2fb"/>
 <text x="580.0" y="87" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
-<g><title>fold_the_clothes · my16: 0.00%</title>
+<g><title>fold_the_clothes · MagicBot: 0.00%</title>
 <rect x="635" y="70" width="106" height="25" rx="3" fill="#cde2fb"/>
 <text x="688.0" y="87" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
-<g><title>fold_the_clothes · JV0: 0.00%</title>
+<g><title>fold_the_clothes · Baseline Model: 0.00%</title>
 <rect x="743" y="70" width="106" height="25" rx="3" fill="#cde2fb"/>
 <text x="796.0" y="87" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
 <text x="94.00" y="114.00" font-size="12" text-anchor="start" font-weight="400" class="">双手端托盘</text>
-<g><title>hold_the_tray_with_both_hands · LoopWAM: 40.00%</title>
-<rect x="311" y="97" width="106" height="25" rx="3" fill="#589ae9"/>
-<text x="364.0" y="114" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
-</g>
-<g><title>hold_the_tray_with_both_hands · VLA-DM0.5: 20.00%</title>
-<rect x="419" y="97" width="106" height="25" rx="3" fill="#94bff1"/>
-<text x="472.0" y="114" font-size="12" text-anchor="middle" style="fill:#000000">20%</text>
-</g>
-<g><title>hold_the_tray_with_both_hands · ambase: 20.00%</title>
-<rect x="527" y="97" width="106" height="25" rx="3" fill="#94bff1"/>
-<text x="580.0" y="114" font-size="12" text-anchor="middle" style="fill:#000000">20%</text>
-</g>
 <g><title>hold_the_tray_with_both_hands · my16: 10.00%</title>
-<rect x="635" y="97" width="106" height="25" rx="3" fill="#b1d0f6"/>
-<text x="688.0" y="114" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
+<rect x="311" y="97" width="106" height="25" rx="3" fill="#b1d0f6"/>
+<text x="364.0" y="114" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
 </g>
 <g><title>hold_the_tray_with_both_hands · JV0: 0.00%</title>
-<rect x="743" y="97" width="106" height="25" rx="3" fill="#cde2fb"/>
-<text x="796.0" y="114" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+<rect x="419" y="97" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="472.0" y="114" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>hold_the_tray_with_both_hands · mc: 0.00%</title>
+<rect x="527" y="97" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="580.0" y="114" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>hold_the_tray_with_both_hands · MagicBot: 0.00%</title>
+<rect x="635" y="97" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="688.0" y="114" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>hold_the_tray_with_both_hands · Baseline Model: 10.00%</title>
+<rect x="743" y="97" width="106" height="25" rx="3" fill="#b1d0f6"/>
+<text x="796.0" y="114" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
 </g>
 <text x="94.00" y="141.00" font-size="12" text-anchor="start" font-weight="400" class="">将物品放入书桌抽屉</text>
-<g><title>place_objects_into_desk_drawer · LoopWAM: 80.00%</title>
-<rect x="311" y="124" width="106" height="25" rx="3" fill="#19549e"/>
-<text x="364.0" y="141" font-size="12" text-anchor="middle" style="fill:#ffffff">80%</text>
-</g>
-<g><title>place_objects_into_desk_drawer · VLA-DM0.5: 90.00%</title>
-<rect x="419" y="124" width="106" height="25" rx="3" fill="#134585"/>
-<text x="472.0" y="141" font-size="12" text-anchor="middle" style="fill:#ffffff">90%</text>
-</g>
-<g><title>place_objects_into_desk_drawer · ambase: 50.00%</title>
-<rect x="527" y="124" width="106" height="25" rx="3" fill="#3987e5"/>
-<text x="580.0" y="141" font-size="12" text-anchor="middle" style="fill:#000000">50%</text>
-</g>
 <g><title>place_objects_into_desk_drawer · my16: 90.00%</title>
-<rect x="635" y="124" width="106" height="25" rx="3" fill="#134585"/>
-<text x="688.0" y="141" font-size="12" text-anchor="middle" style="fill:#ffffff">90%</text>
+<rect x="311" y="124" width="106" height="25" rx="3" fill="#134585"/>
+<text x="364.0" y="141" font-size="12" text-anchor="middle" style="fill:#ffffff">90%</text>
 </g>
 <g><title>place_objects_into_desk_drawer · JV0: 60.00%</title>
-<rect x="743" y="124" width="106" height="25" rx="3" fill="#2d76ce"/>
-<text x="796.0" y="141" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
+<rect x="419" y="124" width="106" height="25" rx="3" fill="#2d76ce"/>
+<text x="472.0" y="141" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
+</g>
+<g><title>place_objects_into_desk_drawer · mc: 0.00%</title>
+<rect x="527" y="124" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="580.0" y="141" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>place_objects_into_desk_drawer · MagicBot: 10.00%</title>
+<rect x="635" y="124" width="106" height="25" rx="3" fill="#b1d0f6"/>
+<text x="688.0" y="141" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
+</g>
+<g><title>place_objects_into_desk_drawer · Baseline Model: 10.00%</title>
+<rect x="743" y="124" width="106" height="25" rx="3" fill="#b1d0f6"/>
+<text x="796.0" y="141" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
 </g>
 <text x="94.00" y="168.00" font-size="12" text-anchor="start" font-weight="400" class="">放入笔筒</text>
-<g><title>put_in_pen_container · LoopWAM: 40.00%</title>
+<g><title>put_in_pen_container · my16: 40.00%</title>
 <rect x="311" y="151" width="106" height="25" rx="3" fill="#589ae9"/>
 <text x="364.0" y="168" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
 </g>
-<g><title>put_in_pen_container · VLA-DM0.5: 60.00%</title>
-<rect x="419" y="151" width="106" height="25" rx="3" fill="#2d76ce"/>
-<text x="472.0" y="168" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
-</g>
-<g><title>put_in_pen_container · ambase: 30.00%</title>
-<rect x="527" y="151" width="106" height="25" rx="3" fill="#77aded"/>
-<text x="580.0" y="168" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
-</g>
-<g><title>put_in_pen_container · my16: 40.00%</title>
-<rect x="635" y="151" width="106" height="25" rx="3" fill="#589ae9"/>
-<text x="688.0" y="168" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
-</g>
 <g><title>put_in_pen_container · JV0: 0.00%</title>
+<rect x="419" y="151" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="472.0" y="168" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>put_in_pen_container · mc: 0.00%</title>
+<rect x="527" y="151" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="580.0" y="168" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>put_in_pen_container · MagicBot: 0.00%</title>
+<rect x="635" y="151" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="688.0" y="168" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>put_in_pen_container · Baseline Model: 0.00%</title>
 <rect x="743" y="151" width="106" height="25" rx="3" fill="#cde2fb"/>
 <text x="796.0" y="168" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
 <text x="94.00" y="195.00" font-size="12" text-anchor="start" font-weight="400" class="">放回鞋子</text>
-<g><title>put_the_shoes_back · LoopWAM: 60.00%</title>
-<rect x="311" y="178" width="106" height="25" rx="3" fill="#2d76ce"/>
-<text x="364.0" y="195" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
-</g>
-<g><title>put_the_shoes_back · VLA-DM0.5: 50.00%</title>
-<rect x="419" y="178" width="106" height="25" rx="3" fill="#3987e5"/>
-<text x="472.0" y="195" font-size="12" text-anchor="middle" style="fill:#000000">50%</text>
-</g>
-<g><title>put_the_shoes_back · ambase: 60.00%</title>
-<rect x="527" y="178" width="106" height="25" rx="3" fill="#2d76ce"/>
-<text x="580.0" y="195" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
-</g>
 <g><title>put_the_shoes_back · my16: not evaluated</title>
-<rect x="635" y="178" width="106" height="25" rx="3" fill="#fcfcfb"/>
+<rect x="311" y="178" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
 <g><title>put_the_shoes_back · JV0: not evaluated</title>
-<rect x="743" y="178" width="106" height="25" rx="3" fill="#fcfcfb"/>
+<rect x="419" y="178" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>put_the_shoes_back · mc: not evaluated</title>
+<rect x="527" y="178" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>put_the_shoes_back · MagicBot: not evaluated</title>
+<rect x="635" y="178" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>put_the_shoes_back · Baseline Model: 0.00%</title>
+<rect x="743" y="178" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="796.0" y="195" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
 <text x="94.00" y="222.00" font-size="12" text-anchor="start" font-weight="400" class="">叠碗</text>
-<g><title>stack_bowls · LoopWAM: 80.00%</title>
-<rect x="311" y="205" width="106" height="25" rx="3" fill="#19549e"/>
-<text x="364.0" y="222" font-size="12" text-anchor="middle" style="fill:#ffffff">80%</text>
-</g>
-<g><title>stack_bowls · VLA-DM0.5: 90.00%</title>
-<rect x="419" y="205" width="106" height="25" rx="3" fill="#134585"/>
-<text x="472.0" y="222" font-size="12" text-anchor="middle" style="fill:#ffffff">90%</text>
-</g>
-<g><title>stack_bowls · ambase: 90.00%</title>
-<rect x="527" y="205" width="106" height="25" rx="3" fill="#134585"/>
-<text x="580.0" y="222" font-size="12" text-anchor="middle" style="fill:#ffffff">90%</text>
-</g>
 <g><title>stack_bowls · my16: 100.00%</title>
-<rect x="635" y="205" width="106" height="25" rx="3" fill="#0d366b"/>
-<text x="688.0" y="222" font-size="12" text-anchor="middle" style="fill:#ffffff">100%</text>
+<rect x="311" y="205" width="106" height="25" rx="3" fill="#0d366b"/>
+<text x="364.0" y="222" font-size="12" text-anchor="middle" style="fill:#ffffff">100%</text>
 </g>
 <g><title>stack_bowls · JV0: 100.00%</title>
-<rect x="743" y="205" width="106" height="25" rx="3" fill="#0d366b"/>
-<text x="796.0" y="222" font-size="12" text-anchor="middle" style="fill:#ffffff">100%</text>
+<rect x="419" y="205" width="106" height="25" rx="3" fill="#0d366b"/>
+<text x="472.0" y="222" font-size="12" text-anchor="middle" style="fill:#ffffff">100%</text>
+</g>
+<g><title>stack_bowls · mc: 0.00%</title>
+<rect x="527" y="205" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="580.0" y="222" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>stack_bowls · MagicBot: 40.00%</title>
+<rect x="635" y="205" width="106" height="25" rx="3" fill="#589ae9"/>
+<text x="688.0" y="222" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
+</g>
+<g><title>stack_bowls · Baseline Model: 30.00%</title>
+<rect x="743" y="205" width="106" height="25" rx="3" fill="#77aded"/>
+<text x="796.0" y="222" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
 </g>
 <text x="94.00" y="249.00" font-size="12" text-anchor="start" font-weight="400" class="">清扫垃圾</text>
-<g><title>sweep_the_trash · LoopWAM: 60.00%</title>
-<rect x="311" y="232" width="106" height="25" rx="3" fill="#2d76ce"/>
-<text x="364.0" y="249" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
-</g>
-<g><title>sweep_the_trash · VLA-DM0.5: 40.00%</title>
-<rect x="419" y="232" width="106" height="25" rx="3" fill="#589ae9"/>
-<text x="472.0" y="249" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
-</g>
-<g><title>sweep_the_trash · ambase: 30.00%</title>
-<rect x="527" y="232" width="106" height="25" rx="3" fill="#77aded"/>
-<text x="580.0" y="249" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
-</g>
 <g><title>sweep_the_trash · my16: not evaluated</title>
-<rect x="635" y="232" width="106" height="25" rx="3" fill="#fcfcfb"/>
+<rect x="311" y="232" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
 <g><title>sweep_the_trash · JV0: not evaluated</title>
-<rect x="743" y="232" width="106" height="25" rx="3" fill="#fcfcfb"/>
+<rect x="419" y="232" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>sweep_the_trash · mc: not evaluated</title>
+<rect x="527" y="232" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>sweep_the_trash · MagicBot: not evaluated</title>
+<rect x="635" y="232" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>sweep_the_trash · Baseline Model: 10.00%</title>
+<rect x="743" y="232" width="106" height="25" rx="3" fill="#b1d0f6"/>
+<text x="796.0" y="249" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
 </g>
 <text x="94.00" y="276.00" font-size="12" text-anchor="start" font-weight="400" class="">整理化妆台</text>
-<g><title>tidy_up_the_makeup_table · LoopWAM: 40.00%</title>
-<rect x="311" y="259" width="106" height="25" rx="3" fill="#589ae9"/>
-<text x="364.0" y="276" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
+<g><title>tidy_up_the_makeup_table · my16: 30.00%</title>
+<rect x="311" y="259" width="106" height="25" rx="3" fill="#77aded"/>
+<text x="364.0" y="276" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
 </g>
-<g><title>tidy_up_the_makeup_table · VLA-DM0.5: 50.00%</title>
-<rect x="419" y="259" width="106" height="25" rx="3" fill="#3987e5"/>
-<text x="472.0" y="276" font-size="12" text-anchor="middle" style="fill:#000000">50%</text>
+<g><title>tidy_up_the_makeup_table · JV0: 0.00%</title>
+<rect x="419" y="259" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="472.0" y="276" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
-<g><title>tidy_up_the_makeup_table · ambase: 0.00%</title>
+<g><title>tidy_up_the_makeup_table · mc: 0.00%</title>
 <rect x="527" y="259" width="106" height="25" rx="3" fill="#cde2fb"/>
 <text x="580.0" y="276" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
-<g><title>tidy_up_the_makeup_table · my16: 30.00%</title>
-<rect x="635" y="259" width="106" height="25" rx="3" fill="#77aded"/>
-<text x="688.0" y="276" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
+<g><title>tidy_up_the_makeup_table · MagicBot: 0.00%</title>
+<rect x="635" y="259" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="688.0" y="276" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
-<g><title>tidy_up_the_makeup_table · JV0: 0.00%</title>
+<g><title>tidy_up_the_makeup_table · Baseline Model: 0.00%</title>
 <rect x="743" y="259" width="106" height="25" rx="3" fill="#cde2fb"/>
 <text x="796.0" y="276" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
 <text x="94.00" y="303.00" font-size="12" text-anchor="start" font-weight="400" class="">打结</text>
-<g><title>tie_a_knot · LoopWAM: 20.00%</title>
-<rect x="311" y="286" width="106" height="25" rx="3" fill="#94bff1"/>
-<text x="364.0" y="303" font-size="12" text-anchor="middle" style="fill:#000000">20%</text>
-</g>
-<g><title>tie_a_knot · VLA-DM0.5: 20.00%</title>
-<rect x="419" y="286" width="106" height="25" rx="3" fill="#94bff1"/>
-<text x="472.0" y="303" font-size="12" text-anchor="middle" style="fill:#000000">20%</text>
-</g>
-<g><title>tie_a_knot · ambase: 20.00%</title>
-<rect x="527" y="286" width="106" height="25" rx="3" fill="#94bff1"/>
-<text x="580.0" y="303" font-size="12" text-anchor="middle" style="fill:#000000">20%</text>
-</g>
 <g><title>tie_a_knot · my16: not evaluated</title>
-<rect x="635" y="286" width="106" height="25" rx="3" fill="#fcfcfb"/>
+<rect x="311" y="286" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
 <g><title>tie_a_knot · JV0: not evaluated</title>
-<rect x="743" y="286" width="106" height="25" rx="3" fill="#fcfcfb"/>
+<rect x="419" y="286" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>tie_a_knot · mc: not evaluated</title>
+<rect x="527" y="286" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>tie_a_knot · MagicBot: not evaluated</title>
+<rect x="635" y="286" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>tie_a_knot · Baseline Model: 0.00%</title>
+<rect x="743" y="286" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="796.0" y="303" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
 <text x="94.00" y="330.00" font-size="12" text-anchor="start" font-weight="400" class="">解开鞋带</text>
-<g><title>untie_the_shoelaces · LoopWAM: not evaluated</title>
+<g><title>untie_the_shoelaces · my16: not evaluated</title>
 <rect x="311" y="313" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
-<g><title>untie_the_shoelaces · VLA-DM0.5: 0.00%</title>
-<rect x="419" y="313" width="106" height="25" rx="3" fill="#cde2fb"/>
-<text x="472.0" y="330" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+<g><title>untie_the_shoelaces · JV0: not evaluated</title>
+<rect x="419" y="313" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
-<g><title>untie_the_shoelaces · ambase: 0.00%</title>
-<rect x="527" y="313" width="106" height="25" rx="3" fill="#cde2fb"/>
-<text x="580.0" y="330" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+<g><title>untie_the_shoelaces · mc: not evaluated</title>
+<rect x="527" y="313" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
-<g><title>untie_the_shoelaces · my16: not evaluated</title>
+<g><title>untie_the_shoelaces · MagicBot: not evaluated</title>
 <rect x="635" y="313" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
-<g><title>untie_the_shoelaces · JV0: not evaluated</title>
-<rect x="743" y="313" width="106" height="25" rx="3" fill="#fcfcfb"/>
+<g><title>untie_the_shoelaces · Baseline Model: 0.00%</title>
+<rect x="743" y="313" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="796.0" y="330" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
 <path d="M 24 346.0 H 850" stroke="#e1e0d9"/>
 <text x="24.00" y="492.00" font-size="12" text-anchor="start" font-weight="600" class="">ALOHA</text>
 <text x="94.00" y="371.00" font-size="12" text-anchor="start" font-weight="400" class="">用粘毛滚筒除尘</text>
-<g><title>lint_roller_remove_dirt · LoopWAM: 30.00%</title>
-<rect x="311" y="354" width="106" height="25" rx="3" fill="#77aded"/>
-<text x="364.0" y="371" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
-</g>
-<g><title>lint_roller_remove_dirt · VLA-DM0.5: 20.00%</title>
-<rect x="419" y="354" width="106" height="25" rx="3" fill="#94bff1"/>
-<text x="472.0" y="371" font-size="12" text-anchor="middle" style="fill:#000000">20%</text>
-</g>
-<g><title>lint_roller_remove_dirt · ambase: 40.00%</title>
-<rect x="527" y="354" width="106" height="25" rx="3" fill="#589ae9"/>
-<text x="580.0" y="371" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
-</g>
 <g><title>lint_roller_remove_dirt · my16: not evaluated</title>
-<rect x="635" y="354" width="106" height="25" rx="3" fill="#fcfcfb"/>
+<rect x="311" y="354" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
 <g><title>lint_roller_remove_dirt · JV0: not evaluated</title>
-<rect x="743" y="354" width="106" height="25" rx="3" fill="#fcfcfb"/>
+<rect x="419" y="354" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>lint_roller_remove_dirt · mc: not evaluated</title>
+<rect x="527" y="354" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>lint_roller_remove_dirt · MagicBot: not evaluated</title>
+<rect x="635" y="354" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>lint_roller_remove_dirt · Baseline Model: 0.00%</title>
+<rect x="743" y="354" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="796.0" y="371" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
 <text x="94.00" y="398.00" font-size="12" text-anchor="start" font-weight="400" class="">打包物品</text>
-<g><title>pack_the_items · LoopWAM: not evaluated</title>
+<g><title>pack_the_items · my16: not evaluated</title>
 <rect x="311" y="381" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
-<g><title>pack_the_items · VLA-DM0.5: 0.00%</title>
-<rect x="419" y="381" width="106" height="25" rx="3" fill="#cde2fb"/>
-<text x="472.0" y="398" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+<g><title>pack_the_items · JV0: not evaluated</title>
+<rect x="419" y="381" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
-<g><title>pack_the_items · ambase: 0.00%</title>
-<rect x="527" y="381" width="106" height="25" rx="3" fill="#cde2fb"/>
-<text x="580.0" y="398" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+<g><title>pack_the_items · mc: not evaluated</title>
+<rect x="527" y="381" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
-<g><title>pack_the_items · my16: not evaluated</title>
+<g><title>pack_the_items · MagicBot: not evaluated</title>
 <rect x="635" y="381" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
-<g><title>pack_the_items · JV0: not evaluated</title>
-<rect x="743" y="381" width="106" height="25" rx="3" fill="#fcfcfb"/>
+<g><title>pack_the_items · Baseline Model: 0.00%</title>
+<rect x="743" y="381" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="796.0" y="398" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
 <text x="94.00" y="425.00" font-size="12" text-anchor="start" font-weight="400" class="">打包牙刷架</text>
-<g><title>pack_the_toothbrush_holder · LoopWAM: not evaluated</title>
+<g><title>pack_the_toothbrush_holder · my16: not evaluated</title>
 <rect x="311" y="408" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
-<g><title>pack_the_toothbrush_holder · VLA-DM0.5: 0.00%</title>
-<rect x="419" y="408" width="106" height="25" rx="3" fill="#cde2fb"/>
-<text x="472.0" y="425" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+<g><title>pack_the_toothbrush_holder · JV0: not evaluated</title>
+<rect x="419" y="408" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
-<g><title>pack_the_toothbrush_holder · ambase: 0.00%</title>
-<rect x="527" y="408" width="106" height="25" rx="3" fill="#cde2fb"/>
-<text x="580.0" y="425" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+<g><title>pack_the_toothbrush_holder · mc: not evaluated</title>
+<rect x="527" y="408" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
-<g><title>pack_the_toothbrush_holder · my16: not evaluated</title>
+<g><title>pack_the_toothbrush_holder · MagicBot: not evaluated</title>
 <rect x="635" y="408" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
-<g><title>pack_the_toothbrush_holder · JV0: not evaluated</title>
-<rect x="743" y="408" width="106" height="25" rx="3" fill="#fcfcfb"/>
+<g><title>pack_the_toothbrush_holder · Baseline Model: 0.00%</title>
+<rect x="743" y="408" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="796.0" y="425" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
 <text x="94.00" y="452.00" font-size="12" text-anchor="start" font-weight="400" class="">涂抹果酱</text>
-<g><title>paint_jam · LoopWAM: 20.00%</title>
-<rect x="311" y="435" width="106" height="25" rx="3" fill="#94bff1"/>
-<text x="364.0" y="452" font-size="12" text-anchor="middle" style="fill:#000000">20%</text>
-</g>
-<g><title>paint_jam · VLA-DM0.5: 0.00%</title>
-<rect x="419" y="435" width="106" height="25" rx="3" fill="#cde2fb"/>
-<text x="472.0" y="452" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
-</g>
-<g><title>paint_jam · ambase: not evaluated</title>
-<rect x="527" y="435" width="106" height="25" rx="3" fill="#fcfcfb"/>
-</g>
 <g><title>paint_jam · my16: not evaluated</title>
-<rect x="635" y="435" width="106" height="25" rx="3" fill="#fcfcfb"/>
+<rect x="311" y="435" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
 <g><title>paint_jam · JV0: not evaluated</title>
-<rect x="743" y="435" width="106" height="25" rx="3" fill="#fcfcfb"/>
+<rect x="419" y="435" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>paint_jam · mc: not evaluated</title>
+<rect x="527" y="435" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>paint_jam · MagicBot: not evaluated</title>
+<rect x="635" y="435" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>paint_jam · Baseline Model: 0.00%</title>
+<rect x="743" y="435" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="796.0" y="452" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
 <text x="94.00" y="479.00" font-size="12" text-anchor="start" font-weight="400" class="">放回书本</text>
-<g><title>put_the_books_back · LoopWAM: 40.00%</title>
-<rect x="311" y="462" width="106" height="25" rx="3" fill="#589ae9"/>
-<text x="364.0" y="479" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
-</g>
-<g><title>put_the_books_back · VLA-DM0.5: 20.00%</title>
-<rect x="419" y="462" width="106" height="25" rx="3" fill="#94bff1"/>
-<text x="472.0" y="479" font-size="12" text-anchor="middle" style="fill:#000000">20%</text>
-</g>
-<g><title>put_the_books_back · ambase: 0.00%</title>
-<rect x="527" y="462" width="106" height="25" rx="3" fill="#cde2fb"/>
-<text x="580.0" y="479" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
-</g>
 <g><title>put_the_books_back · my16: 60.00%</title>
-<rect x="635" y="462" width="106" height="25" rx="3" fill="#2d76ce"/>
-<text x="688.0" y="479" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
+<rect x="311" y="462" width="106" height="25" rx="3" fill="#2d76ce"/>
+<text x="364.0" y="479" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
 </g>
 <g><title>put_the_books_back · JV0: 0.00%</title>
-<rect x="743" y="462" width="106" height="25" rx="3" fill="#cde2fb"/>
-<text x="796.0" y="479" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+<rect x="419" y="462" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="472.0" y="479" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>put_the_books_back · mc: not evaluated</title>
+<rect x="527" y="462" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>put_the_books_back · MagicBot: 0.00%</title>
+<rect x="635" y="462" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="688.0" y="479" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>put_the_books_back · Baseline Model: 20.00%</title>
+<rect x="743" y="462" width="106" height="25" rx="3" fill="#94bff1"/>
+<text x="796.0" y="479" font-size="12" text-anchor="middle" style="fill:#000000">20%</text>
 </g>
 <text x="94.00" y="506.00" font-size="12" text-anchor="start" font-weight="400" class="">将铅笔盒放入书包</text>
-<g><title>put_the_pencil_case_into_the_schoolbag · LoopWAM: not evaluated</title>
+<g><title>put_the_pencil_case_into_the_schoolbag · my16: not evaluated</title>
 <rect x="311" y="489" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
-<g><title>put_the_pencil_case_into_the_schoolbag · VLA-DM0.5: 0.00%</title>
-<rect x="419" y="489" width="106" height="25" rx="3" fill="#cde2fb"/>
-<text x="472.0" y="506" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+<g><title>put_the_pencil_case_into_the_schoolbag · JV0: not evaluated</title>
+<rect x="419" y="489" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
-<g><title>put_the_pencil_case_into_the_schoolbag · ambase: 0.00%</title>
-<rect x="527" y="489" width="106" height="25" rx="3" fill="#cde2fb"/>
-<text x="580.0" y="506" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+<g><title>put_the_pencil_case_into_the_schoolbag · mc: not evaluated</title>
+<rect x="527" y="489" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
-<g><title>put_the_pencil_case_into_the_schoolbag · my16: not evaluated</title>
+<g><title>put_the_pencil_case_into_the_schoolbag · MagicBot: not evaluated</title>
 <rect x="635" y="489" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
-<g><title>put_the_pencil_case_into_the_schoolbag · JV0: not evaluated</title>
-<rect x="743" y="489" width="106" height="25" rx="3" fill="#fcfcfb"/>
+<g><title>put_the_pencil_case_into_the_schoolbag · Baseline Model: 0.00%</title>
+<rect x="743" y="489" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="796.0" y="506" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
 <text x="94.00" y="533.00" font-size="12" text-anchor="start" font-weight="400" class="">用小勺舀取</text>
-<g><title>scoop_with_a_small_spoon · LoopWAM: 90.00%</title>
-<rect x="311" y="516" width="106" height="25" rx="3" fill="#134585"/>
-<text x="364.0" y="533" font-size="12" text-anchor="middle" style="fill:#ffffff">90%</text>
-</g>
-<g><title>scoop_with_a_small_spoon · VLA-DM0.5: 60.00%</title>
-<rect x="419" y="516" width="106" height="25" rx="3" fill="#2d76ce"/>
-<text x="472.0" y="533" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
-</g>
-<g><title>scoop_with_a_small_spoon · ambase: 10.00%</title>
-<rect x="527" y="516" width="106" height="25" rx="3" fill="#b1d0f6"/>
-<text x="580.0" y="533" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
-</g>
 <g><title>scoop_with_a_small_spoon · my16: 40.00%</title>
-<rect x="635" y="516" width="106" height="25" rx="3" fill="#589ae9"/>
-<text x="688.0" y="533" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
+<rect x="311" y="516" width="106" height="25" rx="3" fill="#589ae9"/>
+<text x="364.0" y="533" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
 </g>
 <g><title>scoop_with_a_small_spoon · JV0: 30.00%</title>
-<rect x="743" y="516" width="106" height="25" rx="3" fill="#77aded"/>
-<text x="796.0" y="533" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
+<rect x="419" y="516" width="106" height="25" rx="3" fill="#77aded"/>
+<text x="472.0" y="533" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
+</g>
+<g><title>scoop_with_a_small_spoon · mc: 0.00%</title>
+<rect x="527" y="516" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="580.0" y="533" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>scoop_with_a_small_spoon · MagicBot: 0.00%</title>
+<rect x="635" y="516" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="688.0" y="533" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>scoop_with_a_small_spoon · Baseline Model: 10.00%</title>
+<rect x="743" y="516" width="106" height="25" rx="3" fill="#b1d0f6"/>
+<text x="796.0" y="533" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
 </g>
 <text x="94.00" y="560.00" font-size="12" text-anchor="start" font-weight="400" class="">印章定位</text>
-<g><title>stamp_positioning · LoopWAM: 20.00%</title>
+<g><title>stamp_positioning · my16: 20.00%</title>
 <rect x="311" y="543" width="106" height="25" rx="3" fill="#94bff1"/>
 <text x="364.0" y="560" font-size="12" text-anchor="middle" style="fill:#000000">20%</text>
 </g>
-<g><title>stamp_positioning · VLA-DM0.5: 40.00%</title>
-<rect x="419" y="543" width="106" height="25" rx="3" fill="#589ae9"/>
-<text x="472.0" y="560" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
-</g>
-<g><title>stamp_positioning · ambase: 0.00%</title>
-<rect x="527" y="543" width="106" height="25" rx="3" fill="#cde2fb"/>
-<text x="580.0" y="560" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
-</g>
-<g><title>stamp_positioning · my16: 20.00%</title>
-<rect x="635" y="543" width="106" height="25" rx="3" fill="#94bff1"/>
-<text x="688.0" y="560" font-size="12" text-anchor="middle" style="fill:#000000">20%</text>
-</g>
 <g><title>stamp_positioning · JV0: 10.00%</title>
+<rect x="419" y="543" width="106" height="25" rx="3" fill="#b1d0f6"/>
+<text x="472.0" y="560" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
+</g>
+<g><title>stamp_positioning · mc: not evaluated</title>
+<rect x="527" y="543" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>stamp_positioning · MagicBot: 0.00%</title>
+<rect x="635" y="543" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="688.0" y="560" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>stamp_positioning · Baseline Model: 10.00%</title>
 <rect x="743" y="543" width="106" height="25" rx="3" fill="#b1d0f6"/>
 <text x="796.0" y="560" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
 </g>
 <text x="94.00" y="587.00" font-size="12" text-anchor="start" font-weight="400" class="">擦黑板</text>
-<g><title>wipe_the_blackboard · LoopWAM: 20.00%</title>
-<rect x="311" y="570" width="106" height="25" rx="3" fill="#94bff1"/>
-<text x="364.0" y="587" font-size="12" text-anchor="middle" style="fill:#000000">20%</text>
-</g>
-<g><title>wipe_the_blackboard · VLA-DM0.5: 0.00%</title>
-<rect x="419" y="570" width="106" height="25" rx="3" fill="#cde2fb"/>
-<text x="472.0" y="587" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
-</g>
-<g><title>wipe_the_blackboard · ambase: 0.00%</title>
-<rect x="527" y="570" width="106" height="25" rx="3" fill="#cde2fb"/>
-<text x="580.0" y="587" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
-</g>
 <g><title>wipe_the_blackboard · my16: 10.00%</title>
-<rect x="635" y="570" width="106" height="25" rx="3" fill="#b1d0f6"/>
-<text x="688.0" y="587" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
+<rect x="311" y="570" width="106" height="25" rx="3" fill="#b1d0f6"/>
+<text x="364.0" y="587" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
 </g>
 <g><title>wipe_the_blackboard · JV0: 10.00%</title>
+<rect x="419" y="570" width="106" height="25" rx="3" fill="#b1d0f6"/>
+<text x="472.0" y="587" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
+</g>
+<g><title>wipe_the_blackboard · mc: 70.00%</title>
+<rect x="527" y="570" width="106" height="25" rx="3" fill="#2265b7"/>
+<text x="580.0" y="587" font-size="12" text-anchor="middle" style="fill:#ffffff">70%</text>
+</g>
+<g><title>wipe_the_blackboard · MagicBot: 0.00%</title>
+<rect x="635" y="570" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="688.0" y="587" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>wipe_the_blackboard · Baseline Model: 10.00%</title>
 <rect x="743" y="570" width="106" height="25" rx="3" fill="#b1d0f6"/>
 <text x="796.0" y="587" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
 </g>
 <text x="94.00" y="614.00" font-size="12" text-anchor="start" font-weight="400" class="">用软布包裹</text>
-<g><title>wrap_with_a_soft_cloth · LoopWAM: 40.00%</title>
-<rect x="311" y="597" width="106" height="25" rx="3" fill="#589ae9"/>
-<text x="364.0" y="614" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
-</g>
-<g><title>wrap_with_a_soft_cloth · VLA-DM0.5: 40.00%</title>
-<rect x="419" y="597" width="106" height="25" rx="3" fill="#589ae9"/>
-<text x="472.0" y="614" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
-</g>
-<g><title>wrap_with_a_soft_cloth · ambase: 10.00%</title>
-<rect x="527" y="597" width="106" height="25" rx="3" fill="#b1d0f6"/>
-<text x="580.0" y="614" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
-</g>
 <g><title>wrap_with_a_soft_cloth · my16: not evaluated</title>
-<rect x="635" y="597" width="106" height="25" rx="3" fill="#fcfcfb"/>
+<rect x="311" y="597" width="106" height="25" rx="3" fill="#fcfcfb"/>
 </g>
 <g><title>wrap_with_a_soft_cloth · JV0: not evaluated</title>
-<rect x="743" y="597" width="106" height="25" rx="3" fill="#fcfcfb"/>
+<rect x="419" y="597" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>wrap_with_a_soft_cloth · mc: not evaluated</title>
+<rect x="527" y="597" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>wrap_with_a_soft_cloth · MagicBot: not evaluated</title>
+<rect x="635" y="597" width="106" height="25" rx="3" fill="#fcfcfb"/>
+</g>
+<g><title>wrap_with_a_soft_cloth · Baseline Model: 10.00%</title>
+<rect x="743" y="597" width="106" height="25" rx="3" fill="#b1d0f6"/>
+<text x="796.0" y="614" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
 </g>
 <path d="M 24 630.0 H 850" stroke="#e1e0d9"/>
 <text x="24.00" y="735.50" font-size="12" text-anchor="start" font-weight="600" class="">ARX5</text>
 <text x="94.00" y="655.00" font-size="12" text-anchor="start" font-weight="400" class="">整理花束</text>
-<g><title>arrange_flowers · LoopWAM: 10.00%</title>
+<g><title>arrange_flowers · my16: 10.00%</title>
 <rect x="311" y="638" width="106" height="25" rx="3" fill="#b1d0f6"/>
 <text x="364.0" y="655" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
 </g>
-<g><title>arrange_flowers · VLA-DM0.5: 0.00%</title>
+<g><title>arrange_flowers · JV0: 0.00%</title>
 <rect x="419" y="638" width="106" height="25" rx="3" fill="#cde2fb"/>
 <text x="472.0" y="655" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
-<g><title>arrange_flowers · ambase: 30.00%</title>
-<rect x="527" y="638" width="106" height="25" rx="3" fill="#77aded"/>
-<text x="580.0" y="655" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
+<g><title>arrange_flowers · mc: 10.00%</title>
+<rect x="527" y="638" width="106" height="25" rx="3" fill="#b1d0f6"/>
+<text x="580.0" y="655" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
 </g>
-<g><title>arrange_flowers · my16: 10.00%</title>
-<rect x="635" y="638" width="106" height="25" rx="3" fill="#b1d0f6"/>
-<text x="688.0" y="655" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
+<g><title>arrange_flowers · MagicBot: 0.00%</title>
+<rect x="635" y="638" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="688.0" y="655" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
-<g><title>arrange_flowers · JV0: 0.00%</title>
-<rect x="743" y="638" width="106" height="25" rx="3" fill="#cde2fb"/>
-<text x="796.0" y="655" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+<g><title>arrange_flowers · Baseline Model: 40.00%</title>
+<rect x="743" y="638" width="106" height="25" rx="3" fill="#589ae9"/>
+<text x="796.0" y="655" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
 </g>
 <text x="94.00" y="682.00" font-size="12" text-anchor="start" font-weight="400" class="">挂杯子</text>
-<g><title>hang_the_cup · LoopWAM: 60.00%</title>
-<rect x="311" y="665" width="106" height="25" rx="3" fill="#2d76ce"/>
-<text x="364.0" y="682" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
-</g>
-<g><title>hang_the_cup · VLA-DM0.5: 80.00%</title>
-<rect x="419" y="665" width="106" height="25" rx="3" fill="#19549e"/>
-<text x="472.0" y="682" font-size="12" text-anchor="middle" style="fill:#ffffff">80%</text>
-</g>
-<g><title>hang_the_cup · ambase: 90.00%</title>
-<rect x="527" y="665" width="106" height="25" rx="3" fill="#134585"/>
-<text x="580.0" y="682" font-size="12" text-anchor="middle" style="fill:#ffffff">90%</text>
-</g>
 <g><title>hang_the_cup · my16: 40.00%</title>
+<rect x="311" y="665" width="106" height="25" rx="3" fill="#589ae9"/>
+<text x="364.0" y="682" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
+</g>
+<g><title>hang_the_cup · JV0: 20.00%</title>
+<rect x="419" y="665" width="106" height="25" rx="3" fill="#94bff1"/>
+<text x="472.0" y="682" font-size="12" text-anchor="middle" style="fill:#000000">20%</text>
+</g>
+<g><title>hang_the_cup · mc: 30.00%</title>
+<rect x="527" y="665" width="106" height="25" rx="3" fill="#77aded"/>
+<text x="580.0" y="682" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
+</g>
+<g><title>hang_the_cup · MagicBot: 40.00%</title>
 <rect x="635" y="665" width="106" height="25" rx="3" fill="#589ae9"/>
 <text x="688.0" y="682" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
 </g>
-<g><title>hang_the_cup · JV0: 20.00%</title>
-<rect x="743" y="665" width="106" height="25" rx="3" fill="#94bff1"/>
-<text x="796.0" y="682" font-size="12" text-anchor="middle" style="fill:#000000">20%</text>
+<g><title>hang_the_cup · Baseline Model: 40.00%</title>
+<rect x="743" y="665" width="106" height="25" rx="3" fill="#589ae9"/>
+<text x="796.0" y="682" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
 </g>
 <text x="94.00" y="709.00" font-size="12" text-anchor="start" font-weight="400" class="">挑出绿色积木</text>
-<g><title>pick_out_the_green_blocks · LoopWAM: 100.00%</title>
+<g><title>pick_out_the_green_blocks · my16: 100.00%</title>
 <rect x="311" y="692" width="106" height="25" rx="3" fill="#0d366b"/>
 <text x="364.0" y="709" font-size="12" text-anchor="middle" style="fill:#ffffff">100%</text>
 </g>
-<g><title>pick_out_the_green_blocks · VLA-DM0.5: 100.00%</title>
-<rect x="419" y="692" width="106" height="25" rx="3" fill="#0d366b"/>
-<text x="472.0" y="709" font-size="12" text-anchor="middle" style="fill:#ffffff">100%</text>
+<g><title>pick_out_the_green_blocks · JV0: 80.00%</title>
+<rect x="419" y="692" width="106" height="25" rx="3" fill="#19549e"/>
+<text x="472.0" y="709" font-size="12" text-anchor="middle" style="fill:#ffffff">80%</text>
 </g>
-<g><title>pick_out_the_green_blocks · ambase: 70.00%</title>
+<g><title>pick_out_the_green_blocks · mc: 70.00%</title>
 <rect x="527" y="692" width="106" height="25" rx="3" fill="#2265b7"/>
 <text x="580.0" y="709" font-size="12" text-anchor="middle" style="fill:#ffffff">70%</text>
 </g>
-<g><title>pick_out_the_green_blocks · my16: 100.00%</title>
-<rect x="635" y="692" width="106" height="25" rx="3" fill="#0d366b"/>
-<text x="688.0" y="709" font-size="12" text-anchor="middle" style="fill:#ffffff">100%</text>
+<g><title>pick_out_the_green_blocks · MagicBot: 90.00%</title>
+<rect x="635" y="692" width="106" height="25" rx="3" fill="#134585"/>
+<text x="688.0" y="709" font-size="12" text-anchor="middle" style="fill:#ffffff">90%</text>
 </g>
-<g><title>pick_out_the_green_blocks · JV0: 80.00%</title>
-<rect x="743" y="692" width="106" height="25" rx="3" fill="#19549e"/>
-<text x="796.0" y="709" font-size="12" text-anchor="middle" style="fill:#ffffff">80%</text>
+<g><title>pick_out_the_green_blocks · Baseline Model: 100.00%</title>
+<rect x="743" y="692" width="106" height="25" rx="3" fill="#0d366b"/>
+<text x="796.0" y="709" font-size="12" text-anchor="middle" style="fill:#ffffff">100%</text>
 </g>
 <text x="94.00" y="736.00" font-size="12" text-anchor="start" font-weight="400" class="">按下按钮</text>
-<g><title>press_the_button · LoopWAM: 80.00%</title>
-<rect x="311" y="719" width="106" height="25" rx="3" fill="#19549e"/>
-<text x="364.0" y="736" font-size="12" text-anchor="middle" style="fill:#ffffff">80%</text>
-</g>
-<g><title>press_the_button · VLA-DM0.5: 60.00%</title>
-<rect x="419" y="719" width="106" height="25" rx="3" fill="#2d76ce"/>
-<text x="472.0" y="736" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
-</g>
-<g><title>press_the_button · ambase: 90.00%</title>
-<rect x="527" y="719" width="106" height="25" rx="3" fill="#134585"/>
-<text x="580.0" y="736" font-size="12" text-anchor="middle" style="fill:#ffffff">90%</text>
-</g>
 <g><title>press_the_button · my16: 70.00%</title>
-<rect x="635" y="719" width="106" height="25" rx="3" fill="#2265b7"/>
-<text x="688.0" y="736" font-size="12" text-anchor="middle" style="fill:#ffffff">70%</text>
+<rect x="311" y="719" width="106" height="25" rx="3" fill="#2265b7"/>
+<text x="364.0" y="736" font-size="12" text-anchor="middle" style="fill:#ffffff">70%</text>
 </g>
 <g><title>press_the_button · JV0: 0.00%</title>
+<rect x="419" y="719" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="472.0" y="736" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>press_the_button · mc: 60.00%</title>
+<rect x="527" y="719" width="106" height="25" rx="3" fill="#2d76ce"/>
+<text x="580.0" y="736" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
+</g>
+<g><title>press_the_button · MagicBot: 0.00%</title>
+<rect x="635" y="719" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="688.0" y="736" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>press_the_button · Baseline Model: 0.00%</title>
 <rect x="743" y="719" width="106" height="25" rx="3" fill="#cde2fb"/>
 <text x="796.0" y="736" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
 <text x="94.00" y="763.00" font-size="12" text-anchor="start" font-weight="400" class="">打开电灯开关</text>
-<g><title>turn_on_the_light_switch · LoopWAM: 30.00%</title>
-<rect x="311" y="746" width="106" height="25" rx="3" fill="#77aded"/>
-<text x="364.0" y="763" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
-</g>
-<g><title>turn_on_the_light_switch · VLA-DM0.5: 20.00%</title>
-<rect x="419" y="746" width="106" height="25" rx="3" fill="#94bff1"/>
-<text x="472.0" y="763" font-size="12" text-anchor="middle" style="fill:#000000">20%</text>
-</g>
-<g><title>turn_on_the_light_switch · ambase: 30.00%</title>
-<rect x="527" y="746" width="106" height="25" rx="3" fill="#77aded"/>
-<text x="580.0" y="763" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
-</g>
 <g><title>turn_on_the_light_switch · my16: 50.00%</title>
-<rect x="635" y="746" width="106" height="25" rx="3" fill="#3987e5"/>
-<text x="688.0" y="763" font-size="12" text-anchor="middle" style="fill:#000000">50%</text>
+<rect x="311" y="746" width="106" height="25" rx="3" fill="#3987e5"/>
+<text x="364.0" y="763" font-size="12" text-anchor="middle" style="fill:#000000">50%</text>
 </g>
 <g><title>turn_on_the_light_switch · JV0: 30.00%</title>
-<rect x="743" y="746" width="106" height="25" rx="3" fill="#77aded"/>
-<text x="796.0" y="763" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
+<rect x="419" y="746" width="106" height="25" rx="3" fill="#77aded"/>
+<text x="472.0" y="763" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
+</g>
+<g><title>turn_on_the_light_switch · mc: 40.00%</title>
+<rect x="527" y="746" width="106" height="25" rx="3" fill="#589ae9"/>
+<text x="580.0" y="763" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
+</g>
+<g><title>turn_on_the_light_switch · MagicBot: 0.00%</title>
+<rect x="635" y="746" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="688.0" y="763" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>turn_on_the_light_switch · Baseline Model: 10.00%</title>
+<rect x="743" y="746" width="106" height="25" rx="3" fill="#b1d0f6"/>
+<text x="796.0" y="763" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
 </g>
 <text x="94.00" y="790.00" font-size="12" text-anchor="start" font-weight="400" class="">给花浇水</text>
-<g><title>water_the_flowers · LoopWAM: 70.00%</title>
-<rect x="311" y="773" width="106" height="25" rx="3" fill="#2265b7"/>
-<text x="364.0" y="790" font-size="12" text-anchor="middle" style="fill:#ffffff">70%</text>
-</g>
-<g><title>water_the_flowers · VLA-DM0.5: 90.00%</title>
-<rect x="419" y="773" width="106" height="25" rx="3" fill="#134585"/>
-<text x="472.0" y="790" font-size="12" text-anchor="middle" style="fill:#ffffff">90%</text>
-</g>
-<g><title>water_the_flowers · ambase: 90.00%</title>
-<rect x="527" y="773" width="106" height="25" rx="3" fill="#134585"/>
-<text x="580.0" y="790" font-size="12" text-anchor="middle" style="fill:#ffffff">90%</text>
-</g>
 <g><title>water_the_flowers · my16: 30.00%</title>
-<rect x="635" y="773" width="106" height="25" rx="3" fill="#77aded"/>
-<text x="688.0" y="790" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
+<rect x="311" y="773" width="106" height="25" rx="3" fill="#77aded"/>
+<text x="364.0" y="790" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
 </g>
 <g><title>water_the_flowers · JV0: 0.00%</title>
+<rect x="419" y="773" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="472.0" y="790" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>water_the_flowers · mc: 50.00%</title>
+<rect x="527" y="773" width="106" height="25" rx="3" fill="#3987e5"/>
+<text x="580.0" y="790" font-size="12" text-anchor="middle" style="fill:#000000">50%</text>
+</g>
+<g><title>water_the_flowers · MagicBot: 0.00%</title>
+<rect x="635" y="773" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="688.0" y="790" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>water_the_flowers · Baseline Model: 0.00%</title>
 <rect x="743" y="773" width="106" height="25" rx="3" fill="#cde2fb"/>
 <text x="796.0" y="790" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
 <text x="94.00" y="817.00" font-size="12" text-anchor="start" font-weight="400" class="">擦桌子</text>
-<g><title>wipe_the_table · LoopWAM: 40.00%</title>
-<rect x="311" y="800" width="106" height="25" rx="3" fill="#589ae9"/>
-<text x="364.0" y="817" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
-</g>
-<g><title>wipe_the_table · VLA-DM0.5: 60.00%</title>
-<rect x="419" y="800" width="106" height="25" rx="3" fill="#2d76ce"/>
-<text x="472.0" y="817" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
-</g>
-<g><title>wipe_the_table · ambase: 50.00%</title>
-<rect x="527" y="800" width="106" height="25" rx="3" fill="#3987e5"/>
-<text x="580.0" y="817" font-size="12" text-anchor="middle" style="fill:#000000">50%</text>
-</g>
 <g><title>wipe_the_table · my16: 80.00%</title>
-<rect x="635" y="800" width="106" height="25" rx="3" fill="#19549e"/>
-<text x="688.0" y="817" font-size="12" text-anchor="middle" style="fill:#ffffff">80%</text>
+<rect x="311" y="800" width="106" height="25" rx="3" fill="#19549e"/>
+<text x="364.0" y="817" font-size="12" text-anchor="middle" style="fill:#ffffff">80%</text>
 </g>
 <g><title>wipe_the_table · JV0: 10.00%</title>
-<rect x="743" y="800" width="106" height="25" rx="3" fill="#b1d0f6"/>
-<text x="796.0" y="817" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
+<rect x="419" y="800" width="106" height="25" rx="3" fill="#b1d0f6"/>
+<text x="472.0" y="817" font-size="12" text-anchor="middle" style="fill:#000000">10%</text>
+</g>
+<g><title>wipe_the_table · mc: 70.00%</title>
+<rect x="527" y="800" width="106" height="25" rx="3" fill="#2265b7"/>
+<text x="580.0" y="817" font-size="12" text-anchor="middle" style="fill:#ffffff">70%</text>
+</g>
+<g><title>wipe_the_table · MagicBot: 100.00%</title>
+<rect x="635" y="800" width="106" height="25" rx="3" fill="#0d366b"/>
+<text x="688.0" y="817" font-size="12" text-anchor="middle" style="fill:#ffffff">100%</text>
+</g>
+<g><title>wipe_the_table · Baseline Model: 40.00%</title>
+<rect x="743" y="800" width="106" height="25" rx="3" fill="#589ae9"/>
+<text x="796.0" y="817" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
 </g>
 <path d="M 24 833.0 H 850" stroke="#e1e0d9"/>
 <text x="24.00" y="884.50" font-size="12" text-anchor="start" font-weight="600" class="">UR5</text>
 <text x="94.00" y="858.00" font-size="12" text-anchor="start" font-weight="400" class="">摆放水果</text>
-<g><title>arrange_fruits · LoopWAM: 100.00%</title>
-<rect x="311" y="841" width="106" height="25" rx="3" fill="#0d366b"/>
-<text x="364.0" y="858" font-size="12" text-anchor="middle" style="fill:#ffffff">100%</text>
-</g>
-<g><title>arrange_fruits · VLA-DM0.5: 90.00%</title>
-<rect x="419" y="841" width="106" height="25" rx="3" fill="#134585"/>
-<text x="472.0" y="858" font-size="12" text-anchor="middle" style="fill:#ffffff">90%</text>
-</g>
-<g><title>arrange_fruits · ambase: 70.00%</title>
-<rect x="527" y="841" width="106" height="25" rx="3" fill="#2265b7"/>
-<text x="580.0" y="858" font-size="12" text-anchor="middle" style="fill:#ffffff">70%</text>
-</g>
 <g><title>arrange_fruits · my16: 80.00%</title>
-<rect x="635" y="841" width="106" height="25" rx="3" fill="#19549e"/>
-<text x="688.0" y="858" font-size="12" text-anchor="middle" style="fill:#ffffff">80%</text>
+<rect x="311" y="841" width="106" height="25" rx="3" fill="#19549e"/>
+<text x="364.0" y="858" font-size="12" text-anchor="middle" style="fill:#ffffff">80%</text>
 </g>
 <g><title>arrange_fruits · JV0: 70.00%</title>
-<rect x="743" y="841" width="106" height="25" rx="3" fill="#2265b7"/>
-<text x="796.0" y="858" font-size="12" text-anchor="middle" style="fill:#ffffff">70%</text>
+<rect x="419" y="841" width="106" height="25" rx="3" fill="#2265b7"/>
+<text x="472.0" y="858" font-size="12" text-anchor="middle" style="fill:#ffffff">70%</text>
+</g>
+<g><title>arrange_fruits · mc: 60.00%</title>
+<rect x="527" y="841" width="106" height="25" rx="3" fill="#2d76ce"/>
+<text x="580.0" y="858" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
+</g>
+<g><title>arrange_fruits · MagicBot: 90.00%</title>
+<rect x="635" y="841" width="106" height="25" rx="3" fill="#134585"/>
+<text x="688.0" y="858" font-size="12" text-anchor="middle" style="fill:#ffffff">90%</text>
+</g>
+<g><title>arrange_fruits · Baseline Model: 80.00%</title>
+<rect x="743" y="841" width="106" height="25" rx="3" fill="#19549e"/>
+<text x="796.0" y="858" font-size="12" text-anchor="middle" style="fill:#ffffff">80%</text>
 </g>
 <text x="94.00" y="885.00" font-size="12" text-anchor="start" font-weight="400" class="">物品分类</text>
-<g><title>item_classification · LoopWAM: 100.00%</title>
-<rect x="311" y="868" width="106" height="25" rx="3" fill="#0d366b"/>
-<text x="364.0" y="885" font-size="12" text-anchor="middle" style="fill:#ffffff">100%</text>
-</g>
-<g><title>item_classification · VLA-DM0.5: 80.00%</title>
-<rect x="419" y="868" width="106" height="25" rx="3" fill="#19549e"/>
-<text x="472.0" y="885" font-size="12" text-anchor="middle" style="fill:#ffffff">80%</text>
-</g>
-<g><title>item_classification · ambase: 80.00%</title>
-<rect x="527" y="868" width="106" height="25" rx="3" fill="#19549e"/>
-<text x="580.0" y="885" font-size="12" text-anchor="middle" style="fill:#ffffff">80%</text>
-</g>
 <g><title>item_classification · my16: 60.00%</title>
-<rect x="635" y="868" width="106" height="25" rx="3" fill="#2d76ce"/>
-<text x="688.0" y="885" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
+<rect x="311" y="868" width="106" height="25" rx="3" fill="#2d76ce"/>
+<text x="364.0" y="885" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
 </g>
 <g><title>item_classification · JV0: 60.00%</title>
-<rect x="743" y="868" width="106" height="25" rx="3" fill="#2d76ce"/>
-<text x="796.0" y="885" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
+<rect x="419" y="868" width="106" height="25" rx="3" fill="#2d76ce"/>
+<text x="472.0" y="885" font-size="12" text-anchor="middle" style="fill:#000000">60%</text>
+</g>
+<g><title>item_classification · mc: 0.00%</title>
+<rect x="527" y="868" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="580.0" y="885" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>item_classification · MagicBot: 70.00%</title>
+<rect x="635" y="868" width="106" height="25" rx="3" fill="#2265b7"/>
+<text x="688.0" y="885" font-size="12" text-anchor="middle" style="fill:#ffffff">70%</text>
+</g>
+<g><title>item_classification · Baseline Model: 0.00%</title>
+<rect x="743" y="868" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="796.0" y="885" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
 <text x="94.00" y="912.00" font-size="12" text-anchor="start" font-weight="400" class="">碎纸</text>
-<g><title>shred_paper · LoopWAM: 30.00%</title>
-<rect x="311" y="895" width="106" height="25" rx="3" fill="#77aded"/>
-<text x="364.0" y="912" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
-</g>
-<g><title>shred_paper · VLA-DM0.5: 40.00%</title>
-<rect x="419" y="895" width="106" height="25" rx="3" fill="#589ae9"/>
-<text x="472.0" y="912" font-size="12" text-anchor="middle" style="fill:#000000">40%</text>
-</g>
-<g><title>shred_paper · ambase: 30.00%</title>
-<rect x="527" y="895" width="106" height="25" rx="3" fill="#77aded"/>
-<text x="580.0" y="912" font-size="12" text-anchor="middle" style="fill:#000000">30%</text>
-</g>
 <g><title>shred_paper · my16: 0.00%</title>
+<rect x="311" y="895" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="364.0" y="912" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>shred_paper · JV0: 0.00%</title>
+<rect x="419" y="895" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="472.0" y="912" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>shred_paper · mc: 0.00%</title>
+<rect x="527" y="895" width="106" height="25" rx="3" fill="#cde2fb"/>
+<text x="580.0" y="912" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
+</g>
+<g><title>shred_paper · MagicBot: 0.00%</title>
 <rect x="635" y="895" width="106" height="25" rx="3" fill="#cde2fb"/>
 <text x="688.0" y="912" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
-<g><title>shred_paper · JV0: 0.00%</title>
+<g><title>shred_paper · Baseline Model: 0.00%</title>
 <rect x="743" y="895" width="106" height="25" rx="3" fill="#cde2fb"/>
 <text x="796.0" y="912" font-size="12" text-anchor="middle" style="fill:#000000">0%</text>
 </g>
