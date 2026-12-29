@@ -18,22 +18,22 @@ RoboChallenge 是原力灵机 Dexmal 与 Hugging Face 联合推出的全球首�
 ## 🏆 榜单
 
 <!-- LEADERBOARD_START -->
-> 更新时间: **2026-12-29 11:43:34 UTC+8**
+> 更新时间: **2026-12-29 20:39:17 UTC+8**
 
 ### RoboChallenge Table30 V2
 
 | 排名 | 模型 | 用户 | 分数 | 成功率 (%) |
 |:----:|------|------|-----:|-----------:|
-| 🥇 | my16 | Tymtbo | 41.27 | 30.67 |
-| 🥈 | JV0 | JIIOV | 27.58 | 16.00 |
-| 🥉 | mc | mcBrains | 23.63 | 15.33 |
-| 4 | MagicBot | MagicBot | 20.82 | 14.67 |
-| 5 | Baseline Model | RoboChallenge | 31.48 | 14.33 |
-| 6 | holobrain | HRL | 27.93 | 14.33 |
-| 7 | test_01 | VLA | 22.73 | 12.33 |
-| 8 | W0 | WMA | 21.85 | 12.00 |
-| 9 | debuggers_vla | debuggers | 18.72 | 11.00 |
-| 10 | hcp-e | HCP-E | 19.20 | 10.33 |
+| 🥇 | LoopWAM | LoopWAM | 56.80 | 43.33 |
+| 🥈 | VLA-DM0.5 | KDDI Research | 54.42 | 40.67 |
+| 🥉 | ambase | AVerse001 | 45.00 | 33.00 |
+| 4 | my16 | Tymtbo | 41.27 | 30.67 |
+| 5 | JV0 | JIIOV | 27.58 | 16.00 |
+| 6 | mc | mcBrains | 23.63 | 15.33 |
+| 7 | MagicBot | MagicBot | 20.82 | 14.67 |
+| 8 | Baseline Model | RoboChallenge | 31.48 | 14.33 |
+| 9 | holobrain | HRL | 27.93 | 14.33 |
+| 10 | test_01 | VLA | 22.73 | 12.33 |
 
 _仅展示前 10 名，[查看完整榜单](https://robochallenge.cn/leaderboard)。_
 
